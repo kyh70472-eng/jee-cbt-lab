@@ -17,6 +17,7 @@ export function FilterPanel({
   onChange,
   chapters,
   sources,
+  years,
   count,
   total,
   children,
@@ -25,6 +26,7 @@ export function FilterPanel({
   onChange: (filters: Filters) => void;
   chapters: Array<{ name: string; count: number }>;
   sources: Array<{ name: string; count: number }>;
+  years: Array<{ year: number; count: number }>;
   count: number;
   total: number;
   children?: React.ReactNode;
@@ -35,6 +37,7 @@ export function FilterPanel({
     filters.difficulties.length > 0 ||
     filters.types.length > 0 ||
     filters.sources.length > 0 ||
+    filters.years.length > 0 ||
     filters.search.trim().length > 0;
 
   return (
@@ -52,6 +55,7 @@ export function FilterPanel({
                 difficulties: [],
                 types: [],
                 sources: [],
+                years: [],
                 search: "",
               })
             }
@@ -116,6 +120,31 @@ export function FilterPanel({
                 onClick={() => patch({ sources: toggle(filters.sources, name) })}
               >
                 {name} <span className="ml-1 opacity-50">{n}</span>
+              </Chip>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {years.length > 0 && (
+        <div className="mt-5">
+          <p className="mb-2 text-[11px] font-bold uppercase tracking-wider text-white/40">
+            Year
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <Chip
+              active={filters.years.length === 0}
+              onClick={() => patch({ years: [] })}
+            >
+              All years
+            </Chip>
+            {years.map(({ year, count: n }) => (
+              <Chip
+                key={year}
+                active={filters.years.includes(year)}
+                onClick={() => patch({ years: toggle(filters.years, year) })}
+              >
+                {year} <span className="ml-1 opacity-50">{n}</span>
               </Chip>
             ))}
           </div>

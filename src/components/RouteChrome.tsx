@@ -10,7 +10,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 import VelocitySkew from "@/components/VelocitySkew";
 
 export function isImmersive(pathname: string | null) {
-  return !!pathname && (pathname.startsWith("/music") || pathname.startsWith("/quiz"));
+  return !!pathname && (pathname.startsWith("/music") || pathname.startsWith("/chempyq"));
 }
 
 /** All the site-wide intro / cursor / background effects — skipped in app routes. */

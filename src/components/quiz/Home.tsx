@@ -96,6 +96,17 @@ export function Home({
     );
   }, [allQuestions]);
 
+  const yearStats = useMemo(() => {
+    const counts = new Map<number, number>();
+    for (const q of allQuestions) {
+      if (!q.year) continue;
+      counts.set(q.year, (counts.get(q.year) ?? 0) + 1);
+    }
+    return Array.from(counts, ([year, count]) => ({ year, count })).sort(
+      (a, b) => b.year - a.year,
+    );
+  }, [allQuestions]);
+
   const matchedVideos = useMemo(
     () =>
       filterVideos({
@@ -214,6 +225,7 @@ export function Home({
             onChange={setFilters}
             chapters={chapterStats}
             sources={sourceStats}
+            years={yearStats}
             count={filtered.length}
             total={allQuestions.length}
           >
@@ -325,6 +337,7 @@ export function Home({
             onChange={setFilters}
             chapters={chapterStats}
             sources={sourceStats}
+            years={yearStats}
             count={filtered.length}
             total={allQuestions.length}
           />

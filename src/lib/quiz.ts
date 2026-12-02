@@ -17,6 +17,7 @@ export function filterQuestions(all: Question[], filters: Filters): Question[] {
       !filters.sources.includes(q.source ?? "Curated")
     )
       return false;
+    if (filters.years.length && !filters.years.includes(q.year ?? 0)) return false;
     if (
       search &&
       !`${q.question} ${q.chapter} ${q.topic} ${q.solution}`

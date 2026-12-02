@@ -25,6 +25,7 @@ const emptyFilters: Filters = {
   difficulties: [],
   types: [],
   sources: [],
+  years: [],
   search: "",
 };
 

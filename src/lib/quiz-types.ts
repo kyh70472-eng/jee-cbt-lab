@@ -18,6 +18,8 @@ export interface Question {
   unkeyed?: boolean;
   /** Short label shown in filters, e.g. "JEE Main 2026" */
   source?: string;
+  /** Year of the paper, when known */
+  year?: number;
 }
 
 export interface Video {
@@ -38,6 +40,7 @@ export interface Filters {
   difficulties: Difficulty[];
   types: QuestionType[];
   sources: string[];
+  years: number[];
   search: string;
 }
 

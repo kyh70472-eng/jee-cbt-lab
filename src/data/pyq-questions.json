@@ -1,0 +1,680 @@
+[
+ {
+  "id": "PYQ002-001-000",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "Numeric",
+  "question": "An alkane (Y) requires 8 moles of oxygen for complete combustion and on chlorination with Cl2 /hv, (Y) gives only one monochlorinated product (Z). The total number of primary carbon atoms in (Y)is",
+  "options": null,
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-002-001",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "An optically active alkyl bromide C4 Hg Br,reacts with ethanolic KOHto form major compound [A] which reacts with bromine to give compound [B]. Compound [B] reacts with ethanolic KOH and sodamidetogive compound [c].Onemoleculeof water addsto compound [c] on warmingwith mercuric sulphateand dilute sulphuric acid at 333 K to form compound [D].The functional group in compound D will be confirmed by :",
+  "options": [
+   "Haloformtest",
+   "Lucastest",
+   "Silvermirrortest",
+   "Benedicttest"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-003-002",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Given below are two statements: Statement I: 3-phenylpropene reacts with HBr and gives secondary alkyl bromide having a chiral carbon atom as the majorproduct. Statement Il: Aryl chlorides and aryl cyanides can be prepared by Sandmeyer reaction as well as Gattermann reaction. In the light of the above statements, choose the correct answer from the options given below Both Statement I Both Statement I and Statement II and Statement II are true are false Statement I is true StatementIis false",
+  "options": [
+   "but Statement Ilis",
+   "but Statement Ilis",
+   "false",
+   "true"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-004-003",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Given below are two statements: reaction of CHgMgBr with water. Statement Il: Methane cannot be prepared from unsaturated hydrocarbons and by Wurtz reaction. In the light of the above statements, choose the correct answer from the options given below Both Statement I Both StatementI and Statement II and Statement II are true are false Statement I is true Statement Iis false",
+  "options": [
+   "but Statement Ilis",
+   "but Statement Il is",
+   "false",
+   "true"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-005-004",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Rf value for 2-methylpropene in a solvent system (Ethyl acetate + ether) is 0.42. 2-methylpropene is treated with dilute H2 SO4 to give major organic product (X). Rf value for (X) in the same solvent system under identical condition will be:",
+  "options": [
+   "0.42",
+   "0.82",
+   "0.62",
+   "0.12"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-006-005",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "IUPAC name of the some alkenes are given below.Find out the correct stability order.",
+  "options": [
+   "2-Methylbut-2-ene",
+   "cis-But-2-ene C.2,3-Dimethylbut-2-ene",
+   "Prop-1-ene Choose the correctanswer from the options given below : C>A>B>D C >A>D>B B>D>A>C A>B>C>D",
+   "—"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-007-006",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "For the following Friedel Craft's alkylation reaction, which of the statements are correct? Alkylbenzene Anhydrous",
+  "options": [
+   "Major product is n-propyl benzene.",
+   "iso-propyl carbocation intermediate is also generated.",
+   "Multiple substitution is inevitable.",
+   "Introducing electron-donating substituent on benzene will notproduce any alkylbenzene. Choose the correct answer from the options given below: A and D only B and C only A and C only B and D only"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-008-007",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "\"p\" is a hydrocarbon of molecular formula: Cg H14. On reflux condition produces \"R\", which on treatment with l2 /NaOH gives a yellow precipitate. Acidification of the solution gives \"S\", The structure of \"s\" is given below: HOO) The correct structure of \"p\" is CH: CH3 CH3 CH, CH3 CH,-CH: CH3 CH3 60 (i) Br2 / CHCl3 (ii) NaNH2 excess Major Product (Y) (iii) CH,I (X) (iv) H2. Na/NH3 (1) Compound (x) [styrene] is subjected to the sequence of reactionsas shownabove: (i)Br2/CHCl()NaNH2 excess (i) CH3I (iv) H2, Na/NH3 (),giving Major Product (Y). Molar mass of the major product (Y) formed is g mol- (Given molar mass in g mol-1 c:12, H: 1, O: 16)",
+  "options": [
+   "90",
+   "118",
+   "160",
+   "125"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-010-008",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Consider the following sequence of reactions to give the major product (X) (i) CH,CI / anhydrous AICl: (ii) Cl2 / FeCl3 (X) Major (ii)K,Cr,O, / H,SO,",
+  "options": [
+   "Product",
+   "P g of the major product (X) formed is reacted with",
+   "NaHCO3 solution to liberate a gas which occupied 11.2 dm",
+   "12, O:16, CI:35.5)"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-011-009",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "Numeric",
+  "question": "following products: H - CHO (2 moles), H-CO-CO-CHO,CH3-CO-CO-CH3.The alkene (X) is:",
+  "options": null,
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-012-010",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Identify compounds Aand Ein thefollowing reaction sequence. C2H5 Br2 NaNO/HCI CH,OH Sn (i) KMnO,/KOH AIBr3 HCI 273-278 K () H,O+ NO2 CH2CH2Br C2H5 HOOD COOH NO2 NO2 C2H5 COOH C2H5 Br Br Br",
+  "options": [
+   "Br",
+   "NO2",
+   "NO2",
+   "HO"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-013-011",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "The compound (x) on (i) on heating in the presence of anhydrous AlCl3 and HCI gas gives 2, 4-dimethyl pentane (ii) aromatization gives toluene and (ili) cyclisation gives methyl cyclohexane The correct name of compound (x) is:",
+  "options": [
+   "Hept-2-ene",
+   "Hept-1,3,5-triene",
+   "Heptane",
+   "Hept-2,4,6-triene"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-014-012",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "Numeric",
+  "question": "One mole of an alkane (x) requires 8 mole oxygen for completecombustion.Sumof numberof carbonand hydrogen atomsinthe alkane (x) is",
+  "options": null,
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-015-013",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Consider the isomers of hydrocarbon withmolecularformula C Hio.These isomers do not decolourise KMnO4 solution.",
+  "options": [
+   "These isomers are subjected to chlorination with chlorine in",
+   "presence of lightto givemonochloro compounds.The total",
+   "number of monochloro compounds (structural isomers only)",
+   "formedis"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-017-014",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Identify the correct statements:Thepresence of-NO2 group in benzene ring A.activates the ring towards electrophilic substitutions. B.deactivates the ring towards electrophilic substitutions. C.activates the ring towards nucleophilic substitutions. D. deactivates the ring towards nucleophilic substitutions. Choose the correct answer from the options given below :",
+  "options": [
+   "C and A Only",
+   "B and C Only",
+   "A and D Only",
+   "B and D Only"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-018-015",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Given beloware two statementsfor the following reaction sequence. dil. H,SO,.Hg2+ excess of NaNH, Compound Z X, punoduoO Compound '\" molecular formula Red hot iron tube CgHeCl2 > Compound Q (Molecular formula CgH12) StatementI:Compound'Z'will give yellow precipitate with NaOl. Statementll: Compound'Q'has two different types of'H' atoms (aromatic : aliphatic) in the ratio 1:3. In the light of the above statements, choose the correct answer from the options given below: BothStatementI StatementIistrue and Statement II but Statement ll is arefalse false BothStatementI StatementIisfalse",
+  "options": [
+   "and StatementII",
+   "butStatementIllis",
+   "are true",
+   "true"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-019-016",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Method used for separation of mixture of products (B and C) obtained in thefollowing reaction is FeBr3 Conc. INO3 Br2 Conc.H,SO B+C steam distillation",
+  "options": [
+   "simple distillation",
+   "fractional",
+   "sublimation",
+   "distillation"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-020-017",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "(PhCOO)2 Ph - CH = CH2 Product HBr Considertheabovereaction",
+  "options": [
+   "The reaction proceeds through a more stable radical intermediate.",
+   "The role of peroxide is to generate H (Hydrogen radical).",
+   "During this reaction, benzene is formed as a byproduct.",
+   "1-Bromo-2-phenylethane is formed as the minor product. E. The same reaction in absence of peroxide proceeds via carbocation intermediate Identify the correct statements. Choose the correct answer from the options given b"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-021-018",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Consider the following reaction of benzene. + H,C - C- CH,- CH,- C - Anhydrous AICl",
+  "options": [
+   "aq.NaOH",
+   "(Q)",
+   "In compound (Q),the percentage of oxygen is",
+   "(Nearest integer)"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-022-019",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "2) Br Br (i)Zn, (P) (ii)HBr Major Product Identify (P)",
+  "options": [
+   "Br",
+   "Br",
+   "Br",
+   "Br"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-023-020",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "But-2-yne and hydrogen (one mole each) are separately treated with (i) Pd/C and (i) Na/liq. NH to give the products X and Y respectively. Pd/C But-2-yne + H2 Na/Liq.NH3 Identify the incorrect statements. B and D Only",
+  "options": [
+   "X and Y are stereoisomers.",
+   "Dipole moment of X is zero.",
+   "Boiling point of X is higher than Y",
+   "X and Y react with O3/Zn + H2O to give different Aand C Only products. Choose the correct answer from the options given below : A and B Only B and C Only"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-024-021",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "Numeric",
+  "question": "Consider thefollowing compounds NO2 OCH3 Arrange these compounds in the increasing order of reactivity with nitrating mixture.",
+  "options": null,
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-025-022",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "2) Consider the following reaction : Br NaNH2 +2NaNH2 Br (ii) Br The product Yformed is : 5-methylhex-2-yne Isopropylbut-1-yne 2-methylhex-3-yne 2-methylhex-2-yne Q26: The cycloalkene (X) on bromination consumes one mole of bromine per mole of (X) and gives the product (Y) in which C : Br ratio is 3:1. The percentage of bromine in theproduct (Y)is %. (Nearestinteger)(Given:molarmassin gmol-1H : 1, C : 12, O : 16, Br : 80) Q27: Given beloware two statements: StatementI: Benzene is nitrated to give nitrobenzene, Statement Iis incorrect but Statement Il is which on further treatment with CH3COC1/A1Cl3 correct will give COCH3 Both Statement Iand Statement Il are incorrect NO2 Both Statement I and Statement Il are correct Statementll:-NO2 group is a m-directing,and deactivating group.",
+  "options": [
+   "In the light of the above statements, choose the most",
+   "Statement I is correct but Statement Il is",
+   "appropriateanswerfrom the options given below",
+   "incorrect"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-028-023",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Identify A in the following reaction. 2H2 Pt COOH HOOD KMnO4 HOOD COOH Q29: Choose the correct set of reagents for the following conversion. H = H Ethyl benzenc Br2 /Fe; Cl2, ; alc. KOH Cl2/Fe;Br2/ anhy. A1Cl3; aq. KOH Br2/ anhy. A1Cl3; Cl2, ; aq. KOH Cl2/ anhy.A1Cl3; Br2/Fe; alc.KOH Q30 : Identifythestructureofthefinal product (D) in the following sequence of thereactions : Ph-C-CH,- 3og. NaNH,NH D4",
+  "options": [
+   "B:H",
+   "H;0,/OH Total number of sp2 hybridised carbon atoms inproductD is. Q 31 : The number of optically active products obtained from the complete ozonolysis of the given compound is : H;C-CH=CH-C-CH=CH-CCH=CHCH; CH3 Q32 Given",
+   "—",
+   "—"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-033-024",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Consider the following molecule (X). The structure of X is (X)",
+  "options": [
+   "Br",
+   "Br",
+   "Br",
+   "Br"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-034-025",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Benzene is treated witholeum toproduce compound (x) which when furtherheated with molten sodium hydroxide followed by acidificationproduces compound (Y).The compound Y is treated with zinc metal to produce compound (Z). Identify the structure of compound (Z)from the following option.",
+  "options": [
+   "HO",
+   "HO",
+   "HO",
+   "HO"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-035-026",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "In the following series of reactions identify the major products A l&B respectively. Br, Fe Major product Br Br SO,H SO,H Br Br",
+  "options": [
+   "Br",
+   "Br",
+   "SO;H",
+   "SO;H"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-036-027",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Xg of nitrobenzene on nitration gave 4.2g of m dinitrobenzene.",
+  "options": [
+   "X =.",
+   "g. (nearest integer)",
+   "[Given : molar mass (in gmol-1) C : 12, H : 1,",
+   "O:16, N:14]"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-038-028",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "Numeric",
+  "question": "0.5gofanorganic compoundon combustiongave1.46gof CO2and 0.9g ofH2O.Thepercentageofcarbon in the compoundis . (Nearest integer) [Given : Molar mass (in gmol-1) C : 12, H : 1, O: 16]",
+  "options": null,
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-039-029",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Given below are two statements : Statement (l) : Neopentane forms only one monosubstituted derivative. Statement (ll) : Melting point of neopentane is higher than n- pentane In the light of the above statements, choose the most appropriate answer from the options given below : Statementlis Both Statement I correct but Statement Il is andStatementII are correct incorrect Statement Iis Both Statement I incorrect but",
+  "options": [
+   "and Statement II",
+   "Statement Il is",
+   "are incorrect",
+   "correct"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-040-030",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Isomeric hydrocarbons negative Baeyer's test (Molecular formula CgH12) The total number of isomers from above with four different non-aliphatic substitution sites is - Q41 Which among the following halides will generate the most stable carbocation in the nucleophilic substitution reaction? Ph Br Br",
+  "options": [
+   "Ph",
+   "Ph",
+   "Br",
+   "Br"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-042-031",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Given below are two statements : Statement (I) : On nitration of m-xylene with HNO3,H2 SO4 followed by oxidation, 4-nitrobenzene-1,3-dicarboxylic acid is obtained as the major product. Statement () : -CH3 group is o/p-directing while -NO2 group is m-directing group. In the light of the above statements, choose the correct answer from the options given below : Both StatementI Statement Iis false and Statement II but Statement Il is arefalse true Statement lis true Both StatementI",
+  "options": [
+   "but Statement Il is",
+   "and Statement II",
+   "false",
+   "are true"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-043-032",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Which one of the following reaction sequences will give an azo dye? NH- (i) Sn/HC1 NO, (i) HCI/NaNO (i) NaNO,/HCI (ii) (ii) -naphthol, NaOri CH CN (i) 70%H,SO4 SO,H (ii) PCls (i) SOCl2 NH2",
+  "options": [
+   "()",
+   "(i) NH3",
+   "CH2 CI",
+   "()"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-044-033",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "In the following substitution reaction: C,H,ONa C,H;OH Product NO2 product 'P\" formed is : Br Br OC2H5 NO2 OC2H5 OC2H5 OC2H5 OC2H5 Br NO2 NO2 Q 45 : 2025 (28 The major product of the following reaction is : 2-Phenylhepta-2,5-diene KOH/EtOH (ex Major product 6-Phenylhepta-2,4-diene 6-Phenylhepta-3,5-diene 2-Phenylhepta-2,4-diene Q46: The product B formed in the following reaction sequence is: (A) HC1 .AgCN,",
+  "options": [
+   "(B)",
+   "(Major)",
+   "(Major)",
+   "NC"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-047-034",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Identify product [A], [B] and [C] in the following reaction sequence. Pd/C CH3 - C = CH [A] H2 (i) Zn, II,O [B] + [C] [A] : CH2 = CH2, [B] : H;C C CH, [C] : HCHO [A] : CH, CH=CH> [B] : CH;CHO, [C] : CH;CH,OH [A] : CH;CH,CH, [B] : CH;CHO, [C] : HCHO [A] : CH, CH= CH, [B] : CH,CHO, [C] : HCHO Q48: RTT",
+  "options": [
+   "Following are thefourmolecules\"p\",\"Q\"",
+   "\"R\"and\"s\".",
+   "Which one among the four molecules will",
+   "react with H - Br(aq) at the fastest rate?"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-049-035",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "The product (A) formed in the following reactionsequenceis )Hg.H,SO; CH-C =CH- )HC (A) Product NH2 HO CH3 -C-CH2-OH CH,-CH,-CH-CH,-NH, CH3 NH2 OH CH;-CH2-CH-CH,-OH CH3-C-CH2-NH2 CH3 Q50: Match the LIST-I with LIST-Il LIST-I LIST-II Namereaction Product obtainable Swarts reaction Ethy1 benzene Sandmeyer's reaction Ethyl iodide Wurtz Fittig reaction Cyanobenzene Finkelstein reaction Ethy1 fluoride Choose the correct answer from the options given below: AII, B-I, CII, D-IV A-I, B-, C-I, D-IV A-IV, B-I, C-II, D-II A-IV, B-I, C-I, D-II Q51: The alkane frombelow havingtwo secondaryhydrogensis:",
+  "options": [
+   "4-Ethyl-3,4-dimethyloctane",
+   "2,2,3,3-Tetramethylpentane",
+   "2,2,4,5-Tetramethylheptane",
+   "2,2,4,4-Tetramethylhexane"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ },
+ {
+  "id": "PYQ002-052-036",
+  "chapter": "Hydrocarbons",
+  "topic": "Hydrocarbons",
+  "difficulty": "Medium",
+  "type": "MCQ",
+  "question": "Given below are two statements : Statement I : One mole of propyne reacts with excess of sodium to liberate half a mole of H2 gas. Statement II : Four g of propyne reacts with NaNH2 to liberate NH3 gas which occupies 224 mL at STP. In the light of the above statements, choose the most appropriate answer from the options given below: Statement Iis incorrect but Statement Il is correct Both Statement I and Statement II are correct",
+  "options": [
+   "Statement Iis correct but Statement",
+   "Il is incorrect",
+   "Both Statement I and Statement II",
+   "are incorrect"
+  ],
+  "answer": 0,
+  "solution": "Worked solution is in the source PDF.",
+  "unkeyed": true,
+  "source": "Other",
+  "sourceUrl": "https://drive.google.com/file/d/1_13_1GT1f-5hS8fDb07GBC36qf0967rm/view?usp=sharing"
+ }
+]

@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #050505;
+  --color-ink: #0a0a0c;
+  --color-sony: #0050ff;
+  --color-cyanx: #00d6ff;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display",
+    "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    monospace;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+  background-color: #050505;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(0, 214, 255, 0.28);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 1px solid rgba(0, 214, 255, 0.7);
+  outline-offset: 3px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c1f24;
+  border-radius: 8px;
+  border: 2px solid #050505;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a2e35;
+}
+
+.text-gradient-xm6 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.98) 45%,
+    rgba(190, 225, 255, 0.92) 78%,
+    rgba(0, 214, 255, 0.75) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-glow-xm6 {
+  text-shadow:
+    0 0 32px rgba(255, 255, 255, 0.14),
+    0 2px 24px rgba(0, 80, 255, 0.12);
+}
+
+.hairline-gradient {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 80, 255, 0.7),
+    rgba(0, 214, 255, 0.7),
+    transparent
+  );
+}
+
+@keyframes xm6-hint-pulse {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translateY(6px);
+    opacity: 1;
+  }
+}
+
+.xm6-hint {
+  animation: xm6-hint-pulse 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .xm6-hint {
+    animation: none;
+  }
+}

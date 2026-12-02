@@ -1,0 +1,515 @@
+/* ==================================================================
+   nyxify — scoped shell styles. everything hangs off .nyx-app
+   ================================================================== */
+
+body:has(.nyx-app) {
+  animation: none;
+  background: #000;
+  overflow: hidden;
+}
+
+body:has(.nyx-app) .noise-overlay {
+  display: none;
+}
+
+body:has(.nyx-app) ::selection {
+  background: #1ed760;
+  color: #000;
+}
+
+.nyx-app {
+  --bg: #000;
+  --surface: #121212;
+  --surface-2: #181818;
+  --elev: #1f1f1f;
+  --muted: #a7a7a7;
+  --accent: #1ed760;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+  font-family:
+    "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-feature-settings: "cv11", "ss01";
+  letter-spacing: -0.005em;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.nyx-app *:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.nyx-display {
+  font-family:
+    "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-optical-sizing: auto;
+}
+
+/* ---------------------------------------------------------------- */
+/* shell                                                             */
+/* ---------------------------------------------------------------- */
+.nyx-shell {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 8px;
+  padding: 8px 8px 0;
+  flex: 1;
+  min-height: 0;
+}
+
+.nyx-shell.is-panel {
+  grid-template-columns: 300px minmax(0, 1fr) 340px;
+}
+
+.nyx-sidebar {
+  min-height: 0;
+}
+
+.nyx-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.nyx-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+}
+
+.nyx-panel-slot {
+  min-height: 0;
+  min-width: 0;
+}
+
+.nyx-panel {
+  max-height: 100%;
+}
+
+.nyx-topbar {
+  background: linear-gradient(180deg, rgba(18, 18, 18, 0.92), rgba(18, 18, 18, 0.6));
+  backdrop-filter: blur(14px) saturate(130%);
+}
+
+.nyx-player {
+  flex-shrink: 0;
+}
+
+/* ---------------------------------------------------------------- */
+/* scrollbars                                                        */
+/* ---------------------------------------------------------------- */
+.nyx-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+.nyx-scroll::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+.nyx-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.nyx-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border: 3px solid transparent;
+  background-clip: content-box;
+  border-radius: 8px;
+}
+.nyx-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.32);
+  background-clip: content-box;
+}
+
+.nyx-hscroll {
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+.nyx-hscroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---------------------------------------------------------------- */
+/* brand mark                                                        */
+/* ---------------------------------------------------------------- */
+.nyx-mark {
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2px;
+  width: 26px;
+  height: 26px;
+  padding: 6px;
+  border-radius: 999px;
+  background: var(--accent);
+  flex-shrink: 0;
+  box-shadow: 0 0 24px rgba(30, 215, 96, 0.35);
+}
+.nyx-mark i {
+  display: block;
+  width: 2px;
+  border-radius: 2px;
+  background: #000;
+  height: 40%;
+  animation: nyx-bars 1.1s ease-in-out infinite;
+}
+.nyx-mark i:nth-child(2) {
+  height: 80%;
+  animation-delay: 0.15s;
+}
+.nyx-mark i:nth-child(3) {
+  height: 55%;
+  animation-delay: 0.3s;
+}
+.nyx-mark i:nth-child(4) {
+  height: 95%;
+  animation-delay: 0.45s;
+}
+@keyframes nyx-bars {
+  0%,
+  100% {
+    transform: scaleY(0.55);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.nyx-wordmark {
+  background: linear-gradient(92deg, #fff 20%, #b9f7cf 60%, #1ed760 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------------------------------------------------------------- */
+/* equalizer                                                         */
+/* ---------------------------------------------------------------- */
+.nyx-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2px;
+  width: 14px;
+  height: 14px;
+}
+.nyx-eq i {
+  display: block;
+  width: 2px;
+  border-radius: 1px;
+  background: var(--accent);
+  height: 35%;
+  transform-origin: bottom;
+}
+.nyx-eq.is-on i {
+  animation: nyx-eq 0.9s ease-in-out infinite;
+}
+.nyx-eq.is-on i:nth-child(2) {
+  animation-delay: 0.18s;
+}
+.nyx-eq.is-on i:nth-child(3) {
+  animation-delay: 0.36s;
+}
+@keyframes nyx-eq {
+  0%,
+  100% {
+    height: 28%;
+  }
+  50% {
+    height: 100%;
+  }
+}
+
+/* ---------------------------------------------------------------- */
+/* covers                                                            */
+/* ---------------------------------------------------------------- */
+.nyx-cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), transparent 35%, rgba(0, 0, 0, 0.25));
+  pointer-events: none;
+}
+.nyx-grain {
+  opacity: 0.16;
+  mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------------------------------------------------------------- */
+/* rows / cards                                                      */
+/* ---------------------------------------------------------------- */
+.nyx-row {
+  transition: background-color 0.12s ease;
+}
+.nyx-row:hover {
+  background-color: rgba(255, 255, 255, 0.065);
+}
+.nyx-row:hover .nyx-row-index {
+  color: #fff;
+}
+
+.nyx-card {
+  outline: none;
+}
+
+.nyx-play:hover {
+  box-shadow: 0 10px 30px rgba(30, 215, 96, 0.25);
+}
+
+.nyx-feature {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.nyx-hero {
+  position: relative;
+}
+
+/* ---------------------------------------------------------------- */
+/* sliders                                                           */
+/* ---------------------------------------------------------------- */
+.nyx-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 14px;
+  background: transparent;
+  cursor: pointer;
+  display: block;
+}
+.nyx-range:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.nyx-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(
+    to right,
+    #fff 0%,
+    #fff var(--p, 0%),
+    rgba(255, 255, 255, 0.22) var(--p, 0%),
+    rgba(255, 255, 255, 0.22) 100%
+  );
+}
+.nyx-range:hover::-webkit-slider-runnable-track {
+  background: linear-gradient(
+    to right,
+    var(--accent) 0%,
+    var(--accent) var(--p, 0%),
+    rgba(255, 255, 255, 0.26) var(--p, 0%),
+    rgba(255, 255, 255, 0.26) 100%
+  );
+}
+.nyx-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff;
+  margin-top: -4px;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+.nyx-range:hover::-webkit-slider-thumb,
+.nyx-range:focus-visible::-webkit-slider-thumb {
+  opacity: 1;
+}
+.nyx-range::-moz-range-track {
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+}
+.nyx-range::-moz-range-progress {
+  height: 4px;
+  border-radius: 999px;
+  background: #fff;
+}
+.nyx-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0;
+}
+.nyx-range:hover::-moz-range-thumb {
+  opacity: 1;
+}
+
+/* ---------------------------------------------------------------- */
+/* controls                                                          */
+/* ---------------------------------------------------------------- */
+.nyx-ctl {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.12s ease, transform 0.12s ease;
+  padding: 4px;
+  border-radius: 999px;
+}
+.nyx-ctl:hover {
+  transform: scale(1.06);
+}
+
+/* ---------------------------------------------------------------- */
+/* view enter                                                        */
+/* ---------------------------------------------------------------- */
+.nyx-view {
+  animation: nyx-view-in 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes nyx-view-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------------------------------------------------------- */
+/* toasts                                                            */
+/* ---------------------------------------------------------------- */
+.nyx-toasts {
+  position: fixed;
+  right: 20px;
+  bottom: 104px;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+.nyx-toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  max-width: 360px;
+  border-radius: 8px;
+  background: #1ed760;
+  color: #000;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  animation: nyx-toast-in 0.25s ease both;
+}
+@keyframes nyx-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+}
+.nyx-toast button {
+  color: rgba(0, 0, 0, 0.55);
+}
+.nyx-toast button:hover {
+  color: #000;
+}
+
+/* ---------------------------------------------------------------- */
+/* mobile nav                                                        */
+/* ---------------------------------------------------------------- */
+.nyx-mobile-nav {
+  display: none;
+}
+
+/* ---------------------------------------------------------------- */
+/* responsive                                                        */
+/* ---------------------------------------------------------------- */
+@media (max-width: 1279px) {
+  .nyx-shell.is-panel {
+    grid-template-columns: 300px minmax(0, 1fr);
+  }
+  .nyx-panel-slot {
+    position: fixed;
+    top: 8px;
+    right: 8px;
+    bottom: 96px;
+    width: 360px;
+    z-index: 40;
+    box-shadow: -20px 0 50px rgba(0, 0, 0, 0.55);
+    border-radius: 12px;
+    overflow: hidden;
+    animation: nyx-panel-in 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes nyx-panel-in {
+    from {
+      transform: translateX(24px);
+      opacity: 0;
+    }
+  }
+}
+
+@media (max-width: 899px) {
+  .nyx-shell,
+  .nyx-shell.is-panel {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+    gap: 0;
+  }
+  .nyx-sidebar {
+    display: none;
+  }
+  .nyx-main {
+    border-radius: 0;
+  }
+  .nyx-panel-slot {
+    top: 8px;
+    bottom: 150px;
+    right: 8px;
+    left: 8px;
+    width: auto;
+  }
+}
+
+@media (max-width: 899px) {
+  .nyx-mobile-nav {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 76px;
+    z-index: 35;
+    background: rgba(10, 10, 10, 0.96);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+  }
+  .nyx-content {
+    padding-bottom: 64px;
+  }
+  .nyx-toasts {
+    left: 12px;
+    right: 12px;
+    bottom: 150px;
+  }
+  .nyx-toast {
+    max-width: none;
+  }
+  .nyx-hero h1 {
+    font-size: clamp(32px, 11vw, 52px) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nyx-app *,
+  .nyx-app *::before,
+  .nyx-app *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
